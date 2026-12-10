@@ -1,0 +1,7 @@
+hostname,os,antivirus_enabled,patch_age_days,admin_accounts
+WEB01,Linux,true,8,2
+WIN01,Windows,true,42,1
+WIN02,Windows,false,12,2
+APP01,Linux,true,65,3
+DB01,Linux,true,15,1
+WIN03,Windows,false,51,4
